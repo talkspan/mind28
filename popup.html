@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mind28 Settings</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="images/icon48.png" alt="Mind28 Logo">
+            <h1>Mind²⁸ Settings</h1>
+        </div>
+
+        <div class="setting-row master-toggle">
+            <label for="extensionEnabled">Brain Pause Active</label>
+            <label class="switch">
+                <input type="checkbox" id="extensionEnabled">
+                <span class="slider round"></span>
+            </label>
+        </div>
+
+        <main id="main-settings">
+            <div class="setting-row" id="health-meter-container">
+                <label>Neural Health</label>
+                <div class="health-meter-box">
+                    <div class="health-meter-bar" id="health-meter-bar"></div>
+                    <span class="health-meter-label" id="health-meter-label">--%</span>
+                </div>
+                <p class="health-meter-desc">Your average recall score. Keep it high!</p>
+            </div>
+
+            <div class="setting-row">
+                <label>Intervention Frequency</label>
+                <div class="option-group" id="frequency-options">
+                    <div class="option-card" data-value="every">
+                        <div class="option-text">
+                            <h3>Interval Reload</h3>
+                            <p class="interval-row">
+                                <span>Pause every</span>
+                                <input id="interval-mins" type="number"
+                                       min="1" max="128" step="1" value="90"
+                                       class="interval-input">
+                                <span>min</span>
+                            </p>
+                        </div>
+                        <div class="checkmark-placeholder"></div>
+                    </div>
+                    <div class="option-card" data-value="always">
+                        <div class="option-text">
+                            <h3>Constant Mindfulness</h3>
+                            <p>Intervenes on every prompt submission.</p>
+                        </div>
+                        <div class="checkmark-placeholder"></div>
+                    </div>
+                    <div class="option-card" data-value="daily">
+                        <div class="option-text">
+                            <h3>Daily Calibration</h3>
+                            <p>One intervention to start your day.</p>
+                        </div>
+                        <div class="checkmark-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="setting-row" id="countdown-row" style="display:none;">
+                <label>Next Pause In</label>
+                <div class="countdown-box">
+                    <span id="countdown">-- : -- : --</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div id="status">Settings Saved</div>
+            <span class="version-info">Mind28 v1.0</span>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
