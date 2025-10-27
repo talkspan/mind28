@@ -4,7 +4,8 @@
   "description": "Stop brain activity from falling 50% when you use ChatGPT. Mind28 inserts a Cognitive Pause so you reflect and send sharper prompts.",
   "version": "1.1",
   "permissions": [
-    "storage"
+    "storage",
+    "ai"
   ],
   "host_permissions": [
     "https://chat.openai.com/*",
