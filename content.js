@@ -1,8 +1,8 @@
-/* Mind28 – content.js v2.1 (AI Word Choice Edition) */
+/* Mind28 – content.js v2.1 (AI Word Choice Edition) - Corrected */
 (() => {
     // --- Helper Functions ---
-    const findChatBox = () => document.querySelector('textarea[data-id="root"], textarea#prompt-textarea, div[contenteditable="true"]');
-    const findSendBtn = () => document.querySelector('button[data-testid*="send-button"]');
+    const findChatBox = () => document.querySelector('textarea#prompt-textarea');
+    const findSendBtn = () => document.querySelector('button[data-testid="send-button"]');
     const getBoxValue = box => box.tagName === 'TEXTAREA' ? box.value : box.textContent;
     let modalOpen = false, savedPlainText = "", savedHTML = "";
 
